@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/freelancer-escrow-contracts/main/assets/banner.svg" alt="FreelancerEscrow Contracts" width="100%"/></p>
+
 <div align="center">
 
 # ⛓️ FreelancerEscrow: Smart Contracts
